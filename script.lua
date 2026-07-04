@@ -271,10 +271,10 @@ VerifyBtn.MouseButton1Click:Connect(function()
         MainFrame.Visible = false
         LoginFrame.Visible = true
         
-        local tweenInfo = TweenInfo.new(60, Enum.EasingStyle.Linear)
+        local tweenInfo = TweenInfo.new(10, Enum.EasingStyle.Linear)
         TweenService:Create(ProgressBar, tweenInfo, {Size = UDim2.new(1, 0, 0, 3)}):Play()
         
-        for i = 60, 1, -1 do
+        for i = 10, 1, -1 do
             local indexMensagem = math.clamp(math.ceil((61 - i) / 6), 1, #mensagensDeLogin)
             local textoAtual = mensagensDeLogin[indexMensagem]
             
@@ -286,7 +286,7 @@ VerifyBtn.MouseButton1Click:Connect(function()
         task.wait(0.5)
         
         ScreenGui:Destroy()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/LunarielLovely/Scripts/refs/heads/main/SpeedDraw"))()
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/gumanba/Scripts/main/KickaLuckyBlock"))()
     else
         VerifyBtn.Text = "KEY INVÁLIDA OU INCORRETA!"
         VerifyBtn.BackgroundColor3 = Color3.fromRGB(200, 0, 50)
